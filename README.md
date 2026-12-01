@@ -20,7 +20,6 @@ STOAT is an advanced cyber security platform designed to provide remote cyber op
 Named after the stoat, a fast, intelligent, and adaptable animal, STOAT is built to provide flexibility, speed, and efficiency in modern cyber security environments. The platform combines communication, automation, security operations, training, and collaboration into a single unified solution.
 
 Multi-Platform Command Center
-
 One of the primary features of STOAT is its ability to receive and process commands through multiple communication platforms. Users can securely interact with the platform using:
 
 * Discord
